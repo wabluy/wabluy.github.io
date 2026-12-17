@@ -46,8 +46,8 @@
   {
     "title": "ElasWave: An Elastic-Native System for Scalable Hybrid-Parallel Training",
     "authors": "X Kang, G Xiang, Y Wang*, H Zhang, Y Fang, Y Zhou, Z Tang, Y Lv, ...",
-    "venue": "Preprint",
-    "year": 2025,
+    "venue": "HPCA",
+    "year": 2027,
     "citations": 6,
     "links": {
       "pdf": "https://arxiv.org/abs/2510.00606"
